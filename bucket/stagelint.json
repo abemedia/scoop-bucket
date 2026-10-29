@@ -1,19 +1,19 @@
 {
-    "version": "0.2.1",
+    "version": "0.2.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.1/stagelint-0.2.1-x86_64-pc-windows-gnu.zip",
+            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.2/stagelint-0.2.2-x86_64-pc-windows-gnu.zip",
             "bin": [
                 "stagelint.exe"
             ],
-            "hash": "9604fa05b7b2a484941663b66d6ef295c6065112e35714050cc6b51b71440c24"
+            "hash": "97dbd9d35812b0e73acde267ea2359c7004c597b6e083c43517d1b9e496d3ade"
         },
         "arm64": {
-            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.1/stagelint-0.2.1-aarch64-pc-windows-gnullvm.zip",
+            "url": "https://github.com/abemedia/stagelint/releases/download/v0.2.2/stagelint-0.2.2-aarch64-pc-windows-gnullvm.zip",
             "bin": [
                 "stagelint.exe"
             ],
-            "hash": "dd6d3e4167aa78e3f6910d192d69e5261a4ddc1f004937c0f889ceddb6347255"
+            "hash": "2a7d6b9c0f6854c391400227f293237ad26848ba600450d0e9060e4c33788e5d"
         }
     },
     "homepage": "https://stagelint.dev",
